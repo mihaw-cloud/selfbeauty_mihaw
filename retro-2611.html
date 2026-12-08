@@ -307,17 +307,17 @@ nav{display:none!important}
  → LINEヤフー 지면은 다음 시즌 초반부터 테스트 편성<br>
  <span class="muted" style="font-size:12.5px">※ 싱글원 매출은 싱글원 경유 구매 기준이라 큐텐 총계와 다릅니다. 11월 초반 3일(11/20~22)은 트래픽 목적 그룹으로 운영돼 구매 집계가 없습니다.</span></div>
 
- <h3 style="font-size:18px;color:var(--navy);margin:40px 0 4px;font-weight:700">X 외부광고 — 노출</h3>
+ <h3 style="font-size:18px;color:var(--navy);margin:40px 0 4px;font-weight:700">X 외부광고 — 클릭</h3>
  <div class="grid g4" style="margin-top:12px">
-  <div class="stat"><div class="num acc">268,412</div><div class="lbl">노출 (11/16~12/2)</div><div class="sub">9월 339,588</div></div>
-  <div class="stat"><div class="num">₩333,241</div><div class="lbl">광고비</div><div class="sub">9월 ₩139,614</div></div>
-  <div class="stat"><div class="num">₩1,242</div><div class="lbl">CPM</div><div class="sub">9월 ₩411</div></div>
-  <div class="stat"><div class="num">–</div><div class="lbl">도달</div><div class="sub">11월 미집계</div></div>
+  <div class="stat"><div class="num acc">2,387</div><div class="lbl">클릭 (11/16~12/2)</div><div class="sub">9월 604 · 4.0배</div></div>
+  <div class="stat"><div class="num acc">0.89%</div><div class="lbl">CTR</div><div class="sub">9월 0.18%</div></div>
+  <div class="stat"><div class="num">₩140</div><div class="lbl">CPC</div><div class="sub">9월 ₩231</div></div>
+  <div class="stat"><div class="num">268,412</div><div class="lbl">노출</div><div class="sub">9월 339,588</div></div>
  </div>
- <div class="callout navy"><b>X 광고 노출 339,588 → 268,412(-21.0%), CPM ₩411 → ₩1,242.</b><br>
- · 11월 캠페인 「261120_트래픽_메가와리」 단일 집계(KRW)<br>
- · 도달은 이번 조회 경로에서 제공되지 않아 미집계 — 노출 기준으로만 비교<br>
- → 다음 과제: 같은 광고비로 노출 규모 회복(CPM 관리), 도달 수집 경로 확보</div>
+ <div class="callout navy"><b>X 광고 클릭 604 → 2,387(4.0배), CTR 0.18% → 0.89%, CPC ₩231 → ₩140.</b><br>
+ · 9월은 넓게 보여 주는 도달 목적, 11월은 큐텐으로 보내는 트래픽 목적(「261120_트래픽_메가와리」) — 노출 -21.0%는 목적 변경에 따른 것<br>
+ · 도달은 이번 조회 경로에서 제공되지 않아 미집계<br>
+ → 다음 과제: 트래픽 목적을 유지하면서 노출 규모 확대</div>
 </div></section>
 
 <section id="inf"><div class="wrap">
@@ -416,7 +416,7 @@ const rows=t=>[...t.querySelectorAll('tr')].filter(r=>r.querySelector('td')).map
 // 2장 아래 빈자리: 잘된 점·아쉬운 점·다음 메가와리 (본문 06·07 섹션 숫자로 요약)
 const tri=document.createElement('div');tri.className='tri';
 tri.innerHTML=[['잘된 점','g',['구매 전환율 <b>5.28% → 10.44%</b>, 종료일 전환율 8.43% → 16.30%','립 라인이 매출의 <b>48.9%</b> — 9월 미스트 편중(91.0%) 해소','9월 검증 소재 재투입이 링크클릭 1·2위, 파트너십 CTR 6.42%']],
- ['아쉬운 점','r',['미스트 라인 매출 <b>-30.7%</b>','X 타이업 누적 imp <b>-65.4%</b> — 중반부(11/21~29) 대형 게시 공백','X 광고 CPM ₩411 → ₩1,242']],
+ ['아쉬운 점','r',['미스트 라인 매출 <b>-30.7%</b>','X 타이업 누적 imp <b>-65.4%</b> — 중반부(11/21~29) 대형 게시 공백']],
  ['다음 메가와리','b',['<b>유입 규모 확대</b> — 6월의 1.5배까지 온 유입을 9월 수준으로, X 대형 게시 중반 배치','<b>미스트 라인 재점화</b> — 립에서 통한 1+1·세트 구성 적용','<b>검증 소재 + 신규 소재 병행</b> — 저효율 OFF 후 A/B']]]
  .map(([h,c,xs])=>'<div class="tc '+c+'"><div class="th">'+h+'</div><ul>'+xs.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('');
 S('snapshot',[q('snapshot','p.lead'),q('snapshot','.stats'),q('snapshot','.callout'),tri]);
@@ -468,7 +468,7 @@ S('inflow',[box('pair w',q('inflow','.chartbox'),q('inflow','.scrollx')),q('infl
 // 9 싱글원
 S('ads',[q('ads','.scrollx'),(()=>{const t=document.createElement('div');t.className='ctitle';t.style.marginTop='14px';t.textContent='싱글원 구매 상위 소재 — LINEヤフー 모션 2 · META 이미지 3 (11/20~12/2)';return t;})(),imgrow(SOIMG,5,'싱글원'),q('ads','.callout'),q('ads','p.muted')],'싱글원 — 광고그룹별 (11/20~11/29)');
 // 10 X 외부광고: 전체 성과 + 소재 이미지(x_creatives/ 폴더에 넣으면 들어간다)
-S('ads',[q('ads','.grid'),(()=>{const t=document.createElement('div');t.className='ctitle';t.style.marginTop='14px';t.textContent='X 노출 상위 소재 3 (11/16~12/2)';return t;})(),imgrow(XIMG,3,'X 광고'),q('ads','.callout')],'X 외부광고 — 노출');
+S('ads',[q('ads','.grid'),(()=>{const t=document.createElement('div');t.className='ctitle';t.style.marginTop='14px';t.textContent='X 노출 상위 소재 3 (11/16~12/2)';return t;})(),imgrow(XIMG,3,'X 광고'),q('ads','.callout')],'X 외부광고 — 클릭 4.0배 · CTR 약 5배');
 // 12 인플루언서 요약 + 게시일 차트
 S('inf',[q('inf','p.lead'),q('inf','.stats'),box('c1',q('inf','.chartbox'))]);
 // 13 X 타이업 비교 | 계정별 TOP 12
